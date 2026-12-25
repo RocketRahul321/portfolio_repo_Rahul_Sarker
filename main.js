@@ -233,4 +233,15 @@ $('#copy').addEventListener('click', async e => {
   catch { getSelection().selectAllChildren($('#mail')); b.textContent = 'Selected, press copy'; }
   setTimeout(() => { b.textContent = 'Copy email'; }, 2000);
 });
+
+// Game scenes open in a viewer; without it the link opens the picture
+const view = $('#view');
+$$('.art a').forEach(a => a.onclick = e => {
+  if (!view.showModal || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  view.querySelector('img').src = a.href;
+  view.querySelector('p').textContent = a.textContent.trim();
+  view.showModal();
+});
+view.onclick = e => { if (e.target === view || e.target.closest('button')) view.close(); };
 }
