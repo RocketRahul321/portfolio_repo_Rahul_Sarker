@@ -14,7 +14,8 @@ const schema = {
 };
 // Other providers that speak the OpenAI chat format, recognised by key prefix.
 const OTHERS = [
-  ['AIza', 'https://generativelanguage.googleapis.com/v1beta/openai', 'gemini-flash-latest'],
+  ['AIza', 'https://generativelanguage.googleapis.com/v1beta/openai', 'gemini-flash-lite-latest'],
+  ['AQ.', 'https://generativelanguage.googleapis.com/v1beta/openai', 'gemini-flash-lite-latest'],
   ['gsk_', 'https://api.groq.com/openai/v1', ''],
   ['sk-', 'https://api.openai.com/v1', '']
 ];
