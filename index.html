@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rahul Sarker, web developer and security analyst</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Portfolio of Rahul Sarker, web developer and junior network security analyst in Bangladesh: projects, a hands-on SQL injection demo, experience and contact.">
+<meta name="theme-color" content="#0a1730">
+<meta property="og:title" content="Rahul Sarker, web developer and security analyst">
+<meta property="og:description" content="Projects, a hands-on SQL injection demo, experience and contact.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/og.jpg">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="theme.js"></script>
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<div class="bg" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="nv" aria-hidden="true"></div>
+
+<header class="glass">
+  <a class="me" href="#top">Rahul Sarker</a>
+  <nav aria-label="Sections"><a href="#work">Projects</a><a href="#security">Security</a><a href="#city">City</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <button class="look" id="look" type="button" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.600"/><circle cx="8" cy="17" r="2.600"/></svg><span>Theme</span></button>
+</header>
+<div class="panel glass" id="panel" hidden>
+  <fieldset><legend>Colour theme</legend><div class="sw">
+    <label><input type="radio" name="theme" value="navy"><b style="background:#14305e"></b>Navy</label>
+    <label><input type="radio" name="theme" value="black"><b style="background:#101011"></b>Black</label>
+    <label><input type="radio" name="theme" value="blue"><b style="background:#1557c4"></b>Blue</label>
+    <label><input type="radio" name="theme" value="red"><b style="background:#8d1622"></b>Red</label></div></fieldset>
+  <fieldset><legend>Effects</legend>
+    <label class="tg"><input type="checkbox" name="fx" value="leaves">Wind and leaves</label>
+    <label class="tg"><input type="checkbox" name="fx" value="rain">Monsoon rain</label>
+    <label class="tg"><input type="checkbox" name="fx" value="stars">Shooting stars</label>
+    <label class="tg"><input type="checkbox" name="fx" value="night">Night vision</label></fieldset>
+</div>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <h1>Rahul Sarker</h1>
+      <p class="job">Web developer and junior network security analyst</p>
+      <p class="lead">I build web applications and test them for vulnerabilities: where the problem is, why it happens and how to fix it. Currently in the 11th semester of B.Sc. in CSE at AIUB, and open to internships and entry-level roles.</p>
+      <div class="acts"><a class="btn" href="#work">View projects</a><a class="btn ghost" href="assets/Rahul-Sarker-CV.pdf" download>Download CV</a></div>
+    </div>
+    <figure class="glass"><img src="assets/rahul.webp" alt="Portrait of Rahul Sarker" width="425" height="425" fetchpriority="high">
+      <figcaption><span>Bangladesh time</span><time id="clock"></time></figcaption></figure>
+  </section>
+
+  <section id="work">
+    <h2>Projects</h2>
+    <p class="sub">Eight web projects. Seven have a live site you can open.</p>
+    <div class="grid">
+      <article class="proj big" id="cybernexus">
+        <div class="pic"><i class="ic" data-ic="shield"></i></div>
+        <div class="txt">
+          <h3>CyberNexus</h3>
+          <p><!--CN-->An all-in-one cybersecurity project.</p>
+          <div class="acts"><a class="btn" href="https://project-cybernexus-all-in-one-cyber.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> CyberNexus</span></a></div>
+        </div>
+      </article>
+      <article class="proj" id="p-stream">
+        <div class="pic"><img src="assets/shots/streaming.webp" alt="Lumora streaming home screen" width="1200" height="750" loading="lazy"></div>
+        <div class="txt">
+          <h3>Lumora streaming</h3>
+          <p>A streaming front end for movies, series, anime and cartoons, with trailers, a watchlist and an AI assistant for finding something to watch.</p>
+          <div class="acts"><a class="btn" href="https://streaming-web-site.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> Lumora streaming</span></a><a class="lnk" href="https://github.com/RocketRahul321/streaming-web-site" target="_blank" rel="noopener">Source code<span class="sr"> of Lumora streaming</span></a></div>
+        </div>
+      </article>
+      <article class="proj" id="p-shop">
+        <div class="pic"><img src="assets/shots/shop.webp" alt="Lumora shop home screen" width="1200" height="750" loading="lazy"></div>
+        <div class="txt">
+          <h3>Lumora shop</h3>
+          <p>An online store built for Bangladesh: Bangla and English, taka or dollars, cash on delivery, flash sales and ten departments in one cart.</p>
+          <div class="acts"><a class="btn" href="https://e-commerce-website-omega-three.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> Lumora shop</span></a><a class="lnk" href="https://github.com/RocketRahul321/E-commerce-website-" target="_blank" rel="noopener">Source code<span class="sr"> of Lumora shop</span></a></div>
+        </div>
+      </article>
+      <article class="proj" id="p-study">
+        <div class="pic"><img src="assets/shots/study.webp" alt="Smart Study Workspace home screen" width="1200" height="750" loading="lazy"></div>
+        <div class="txt">
+          <h3>Smart Study Workspace</h3>
+          <p>PDF viewer, whiteboard and mind-map notes side by side in one window. Import from Google Drive, link notes to PDF pages and export.</p>
+          <div class="acts"><a class="btn" href="https://universal-smart-study-workspace.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> Smart Study Workspace</span></a><a class="lnk" href="https://github.com/RocketRahul321/Universal-Smart-Study-Workspace" target="_blank" rel="noopener">Source code<span class="sr"> of Smart Study Workspace</span></a></div>
+        </div>
+      </article>
+      <article class="proj" id="p-bcs">
+        <div class="pic"><img src="assets/shots/bcs.webp" alt="BCS Study Zone home screen" width="1200" height="750" loading="lazy"></div>
+        <div class="txt">
+          <h3>BCS Study Zone</h3>
+          <p>Job-exam preparation in Bangla, with MCQ practice, a study routine, progress reports, a dictionary and video lessons.</p>
+          <div class="acts"><a class="btn" href="https://bcs-study-zone.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> BCS Study Zone</span></a><a class="lnk" href="https://github.com/RocketRahul321/web-for-bcs" target="_blank" rel="noopener">Source code<span class="sr"> of BCS Study Zone</span></a></div>
+        </div>
+      </article>
+      <article class="proj" id="p-lang">
+        <div class="pic"><i class="ic" data-ic="language"></i></div>
+        <div class="txt">
+          <h3>Language Learner</h3>
+          <p>A site for learning English and Bangla.</p>
+          <div class="acts"><a class="btn" href="https://universal-language-tool-english-and.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> Language Learner</span></a><a class="lnk" href="https://github.com/RocketRahul321/universal-language-tool-english-and-bangla" target="_blank" rel="noopener">Source code<span class="sr"> of Language Learner</span></a></div>
+        </div>
+      </article>
+      <article class="proj" id="p-mess">
+        <div class="pic"><i class="ic" data-ic="meal"></i></div>
+        <div class="txt">
+          <h3>Smart Mess</h3>
+          <p>Hostel mess management on the web.</p>
+          <div class="acts"><a class="btn" href="https://hostel-mess-management-two.vercel.app/" target="_blank" rel="noopener">Open site<span class="sr"> Smart Mess</span></a><a class="lnk" href="https://github.com/RocketRahul321/hostel-mess-management" target="_blank" rel="noopener">Source code<span class="sr"> of Smart Mess</span></a></div>
+        </div>
+      </article>
+      <article class="proj big" id="p-market">
+        <div class="pic"><i class="ic" data-ic="trend"></i></div>
+        <div class="txt">
+          <h3>AI Market Intelligence</h3>
+          <p>A SaaS platform for market intelligence and product trend analysis. No live site yet.</p>
+          <div class="acts"><a class="lnk" href="https://github.com/RocketRahul321/Build-an-Advanced-AI-Powered-Market-Intelligence-Product-Trend-Analysis-SaaS-Platform" target="_blank" rel="noopener">Source code<span class="sr"> of AI Market Intelligence</span></a></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="security">
+    <h2>See an SQL injection, then fix it</h2>
+    <p class="sub">One of the OWASP Top 10 flaws I test for. Type in the box and watch the query change. This is a simulation that runs only in your browser.</p>
+    <div class="lab glass">
+      <div class="left">
+        <label for="user">Username</label>
+        <input id="user" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" value="' OR 1=1 -- ">
+        <div class="try"><button type="button" data-v="rahul">Normal user</button><button type="button" data-v="' OR 1=1 -- ">Injection</button><button type="button" data-v="admin' -- ">Skip the password</button></div>
+        <fieldset><legend>Server code</legend><label><input type="radio" name="mode" id="m-bad" value="bad" checked>Joins text into SQL</label><label><input type="radio" name="mode" id="m-good" value="good">Uses a prepared statement</label></fieldset>
+      </div>
+      <div class="right"><pre id="sql" tabindex="0" aria-label="Query sent to the database"></pre><div id="out" role="status"></div></div>
+    </div>
+  </section>
+
+  <section class="city" id="city">
+    <div class="view">
+      <div class="skies" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="scene" id="scene" aria-hidden="true"></div>
+      <div class="cap glass"><h2>Dhaka through time</h2><strong id="year">1800</strong><p id="note">Boats, thatched houses and Mughal mosques line the Buriganga.</p></div>
+      <div class="years glass" role="group" aria-label="Go to a year"><button type="button">1800</button><button type="button">1900</button><button type="button">2000</button><button type="button">2100</button><button type="button">3000</button></div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="glass pad">
+    <div class="axis" aria-hidden="true"><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+    <ul class="jobs">
+      <li><div class="role"><h3>Junior web developer, frontend and backend</h3><ul><li>Built responsive websites with HTML, CSS, JavaScript and Bootstrap</li><li>Added interactive features to web pages with JavaScript</li><li>Developed backend features with Node.js, PHP and SQL databases</li></ul></div>
+        <div class="track"><span class="bar" style="left:20%">2023 – 2026</span></div></li>
+      <li><div class="role"><h3>Junior application tester, vulnerabilities</h3><ul><li>Tested web and mobile apps for OWASP Top 10 flaws like SQL injection and XSS</li><li>Used Burp Suite, OWASP ZAP and Nmap on Kali Linux to find and verify issues</li><li>Wrote short reports explaining each issue and how to fix it</li></ul></div>
+        <div class="track"><span class="bar" style="left:40%">2024 – 2026</span></div></li>
+      <li><div class="role"><h3>Junior network engineer</h3><ul><li>Set up LANs, routers, switches and firewall rules in lab environments</li><li>Monitored traffic with Wireshark, scanned hosts and open ports with Nmap</li></ul></div>
+        <div class="track"><span class="bar" style="left:20%">2023 – 2026</span></div></li>
+      <li><div class="role"><h3>Junior IoT engineer</h3><ul><li>Built prototypes with sensors and microcontrollers linked to web dashboards</li></ul></div>
+        <div class="track"><span class="bar" style="left:60%">2025 – 2026</span></div></li>
+      <li><div class="role"><h3>Junior data scientist</h3><ul><li>Cleaned and analysed data with Python and SQL; built basic ML models</li></ul></div>
+        <div class="track"><span class="bar" style="left:40%">2024 – 2026</span></div></li>
+      <li><div class="role"><h3>Game UI engineer</h3><ul><li>Designed game menus, HUDs and UI screens with Unity and HTML5</li></ul></div>
+        <div class="track"><span class="bar" style="left:0%">2022 – 2026</span></div></li>
+    </ul></div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="cons">
+      <div class="con"><i class="ic" data-ic="code"></i><div><h3>Frontend</h3><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li></ul></div></div>
+      <div class="con"><i class="ic" data-ic="server"></i><div><h3>Backend</h3><ul><li>PHP</li><li>Node.js</li></ul></div></div>
+      <div class="con"><i class="ic" data-ic="database"></i><div><h3>Databases</h3><ul><li>SQL</li><li>PL/SQL</li><li>Oracle Database</li><li>MySQL</li></ul></div></div>
+      <div class="con"><i class="ic" data-ic="shield"></i><div><h3>Security on Linux</h3><ul><li>Kali Linux</li><li>Nmap</li><li>Wireshark</li><li>Burp Suite</li><li>Metasploit</li><li>OWASP ZAP</li><li>SQLmap</li></ul></div></div>
+      <div class="con"><i class="ic" data-ic="game"></i><div><h3>Games and 3D</h3><ul><li>Unity</li><li>Unreal Engine</li><li>Blender</li></ul></div></div>
+      <div class="con"><i class="ic" data-ic="terminal"></i><div><h3>Everyday tools</h3><ul><li>Python</li><li>Git and GitHub</li><li>Linux command line</li></ul></div></div>
+    </div>
+    <p class="sub soft">Also leadership, management, problem solving, teamwork and communication. Interests: marathon running, game development and 3D design.</p>
+    <h2 class="h2b">Education</h2>
+    <ul class="edu glass pad">
+      <li><h3>B.Sc. in CSE</h3><p>American International University-Bangladesh (AIUB). Major in Information Systems, minor in Computer Engineering.</p><strong>11th semester</strong></li>
+      <li><h3>Diploma in Cybersecurity</h3><p>Creative IT Institute. Network engineering and security, Linux operating systems, ethical hacking and penetration testing.</p><strong>Ongoing</strong></li>
+      <li><h3>HSC</h3><p>Firoza Bashar Ideal College</p><strong>2022</strong></li>
+      <li><h3>SSC</h3><p>K. K. Govt. High School, Munshiganj</p><strong>2020</strong></li>
+    </ul>
+  </section>
+
+  <section id="today">
+    <h2>Today's security note</h2>
+    <p class="sub"><span id="date"></span> <span id="by"></span></p>
+    <div class="daily glass pad"><div><h3 id="d-title"></h3><p id="d-tip"></p></div><div><h3>Quick question</h3><p id="d-q"></p><details><summary>Show answer</summary><p id="d-a"></p></details></div></div>
+  </section>
+
+  <section id="contact">
+    <div class="glass pad base">
+      <h2>Contact</h2>
+      <p class="sub">Open to internships and entry-level roles in web development, network security and application security testing.</p>
+      <div class="mail"><a id="mail" href="mailto:rahulsarker212bejoy@gmail.com">rahulsarker212bejoy@gmail.com</a><button class="btn" id="copy" type="button">Copy email</button></div>
+      <ul class="ways">
+        <li><a href="https://www.linkedin.com/in/rahul-sarker-b7a0612b8" target="_blank" rel="noopener"><i class="ic" data-ic="linkedin"></i>LinkedIn</a></li>
+        <li><a href="https://github.com/RocketRahul321" target="_blank" rel="noopener"><i class="ic" data-ic="github"></i>GitHub</a></li>
+        <li><a href="tel:+8801716165257"><i class="ic" data-ic="phone"></i>+880 1716-165257</a></li>
+        <li><a href="assets/Rahul-Sarker-CV.pdf" download><i class="ic" data-ic="cv"></i>Download CV</a></li>
+      </ul>
+    </div>
+    <footer><span>© 2026 Rahul Sarker</span><a href="#top">Back to top</a></footer>
+  </section>
+</main>
+</body>
+</html>
