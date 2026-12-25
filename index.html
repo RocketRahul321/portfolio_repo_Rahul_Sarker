@@ -26,7 +26,7 @@
 
 <header class="glass">
   <a class="me" href="#top">Rahul Sarker</a>
-  <nav aria-label="Sections"><a href="#work">Projects</a><a href="#games">Games</a><a href="#security">Security</a><a href="#city">City</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="#work">Projects</a><a href="#games">Games</a><a href="#research">Research</a><a href="#security">Security</a><a href="#city">City</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
   <button class="look" id="look" type="button" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.600"/><circle cx="8" cy="17" r="2.600"/></svg><span>Theme</span></button>
 </header>
 <div class="panel glass" id="panel" hidden>
@@ -155,6 +155,25 @@
     </ul>
   </section>
   <dialog id="view" aria-label="Scene"><img alt=""><p></p><button class="btn" type="button">Close</button></dialog>
+
+  <section id="research">
+    <h2>Research</h2>
+    <p class="sub">Three papers in progress with a team at AIUB, on machine learning for optical networks. I am the first author.</p>
+    <div class="grid res">
+      <article class="proj">
+        <div class="pic"><img src="assets/research/splits.webp" alt="Bar charts of prediction error under two ways of splitting the data" width="1280" height="760" loading="lazy"></div>
+        <div class="txt"><h3>Fair testing for signal-quality models</h3><p>Models that predict signal quality in multi-band fibre networks look better than they are when the training and test data share the same scenarios. This work measures the gap and explains what the models rely on.</p></div>
+      </article>
+      <article class="proj">
+        <div class="pic"><img src="assets/research/shortcut.webp" alt="Bar chart of model accuracy under three test methods" width="1280" height="760" loading="lazy"></div>
+        <div class="txt"><h3>Finding shortcuts with explainable AI</h3><p>On data from a real production network, a model can score well by recognising each connection instead of learning the signal. Explainable AI and tests on unseen routes expose the shortcut.</p></div>
+      </article>
+      <article class="proj">
+        <div class="pic"><img src="assets/research/twin.webp" alt="Line chart of measured and predicted signal quality over time" width="1280" height="760" loading="lazy"></div>
+        <div class="txt"><h3>A digital twin that learns across connections</h3><p>Predicts signal quality for a connection it was not trained on. It halved the error after an equipment change, while a simple baseline still did better on stable connections.</p></div>
+      </article>
+    </div>
+  </section>
 
   <section id="security">
     <h2>See an SQL injection, then fix it</h2>
