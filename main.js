@@ -206,13 +206,27 @@ const icons = {
   phone: '<path class="d" d="M20 8 11 10c-2 20 18 42 39 39l2-9-11-6-5 5c-6-2-12-9-14-15l5-5Z"/><path class="d a" d="M36 10c8 1 13 6 14 14"/>',
   cv: '<path class="d" d="M10 36v12c0 3 2 5 5 5h30c3 0 5-2 5-5V36"/><path class="d a" d="M30 7v31M19 27l11 11 11-11"/>'
 };
-const play = el => { el.classList.remove('play'); void el.getBoundingClientRect(); el.classList.add('play'); };
-const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { play(e.target); seen.unobserve(e.target); } }), { threshold: .6 });
+// Line icon first; the Lottie version replaces it once its file and the player have loaded.
+let player;
+const loadPlayer = () => player ??= new Promise((ok, no) => {
+  const s = document.createElement('script'); s.src = 'assets/vendor/lottie_light.min.js';
+  s.onload = () => ok(window.lottie); s.onerror = no; document.head.append(s);
+});
+async function animate(el) {
+  const [lottie, data] = await Promise.all([loadPlayer(), fetch(`assets/icons/${el.dataset.ic}.json`).then(r => r.ok ? r.json() : Promise.reject())]);
+  el.replaceChildren();
+  const a = lottie.loadAnimation({ container: el, renderer: 'svg', loop: false, autoplay: false, animationData: data });
+  const rest = () => a.goToAndStop(a.totalFrames * .6, true);   // a frame where the drawing is complete
+  if (calm.matches) return rest();
+  a.addEventListener('complete', rest);
+  a.goToAndPlay(0, true);
+  el.closest('a,.con,.proj').addEventListener('pointerenter', () => { if (a.isPaused) a.goToAndPlay(0, true); });
+}
+const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { seen.unobserve(e.target); animate(e.target).catch(() => {}); } }), { rootMargin: '0px 0px -10% 0px' });
 $$('.ic').forEach(el => {
   el.setAttribute('aria-hidden', 'true');
-  el.innerHTML = `<svg viewBox="0 0 60 60">${icons[el.dataset.ic].replaceAll('class="d', 'pathLength="1" class="d')}</svg>`;
+  el.innerHTML = `<svg viewBox="0 0 60 60">${icons[el.dataset.ic]}</svg>`;
   seen.observe(el);
-  el.closest('a,.con,.proj').addEventListener('pointerenter', () => play(el));
 });
 
 /* ---------- Copy email ---------- */
