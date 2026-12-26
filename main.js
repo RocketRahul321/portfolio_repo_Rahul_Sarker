@@ -144,7 +144,6 @@ fetch('daily.json').then(r => r.json()).then(list => note(list[day % list.length
   .then(() => fetch('/api/daily')).then(r => r.status === 200 ? r.json() : null).then(d => {
     if (!d || !['title', 'tip', 'question', 'answer'].every(k => typeof d[k] === 'string')) return;
     $('#today').hidden = false; note(d, 'Written by AI today, so check it before relying on it.');
-    if (!store.get('theme') && $$('[name=theme]').some(r => r.value === d.theme)) setTheme(d.theme);
   }).catch(() => {});
 
 /* ---------- SQL injection demo (nothing leaves the page) ---------- */
